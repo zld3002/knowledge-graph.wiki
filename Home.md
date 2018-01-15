@@ -26,3 +26,7 @@ OpenKG.CN
 
 点击阅读原文，进入 OpenKG 博客
 阅读原文
+
+
+中文通用百科知识图谱（CN-DBpedia）
+[中文通用百科知识图谱（CN-DBpedia）](http://openkg.cn/dataset/cndbpedia)
