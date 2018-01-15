@@ -1,4 +1,5 @@
 # 北大知识图谱
+github
 [地址](https://github.com/thunlp)
 
 xlore
