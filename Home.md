@@ -3,6 +3,17 @@
 
 
 [地址](http://xlore.org/mapping.html)
+
+中文通用百科知识图谱（CN-DBpedia）
+[中文通用百科知识图谱（CN-DBpedia）](http://openkg.cn/dataset/cndbpedia)
+
+
+http://wiki.dbpedia.org/apply
+[http://wiki.dbpedia.org/apply](http://wiki.dbpedia.org/apply)
+
+
+
+[https://www.wikidata.org/wiki/Wikidata:Main_Page](https://www.wikidata.org/wiki/Wikidata:Main_Page)
 # 科普 | 知识图谱相关的名词解释
 原创 2017-12-04 OpenKG 开放知识图谱
 知识图谱（Knowledge Graph）是谷歌于2012年提出。企业通常出于商业目的去设计新的概念和名词。但每一个概念的提出都有其历史渊源和本质内涵。下面列举了知识图谱相关的几个概念，并简要阐明了它们与知识图谱的关系和区别。
@@ -28,13 +39,3 @@ OpenKG.CN
 阅读原文
 
 
-中文通用百科知识图谱（CN-DBpedia）
-[中文通用百科知识图谱（CN-DBpedia）](http://openkg.cn/dataset/cndbpedia)
-
-
-http://wiki.dbpedia.org/apply
-[http://wiki.dbpedia.org/apply](http://wiki.dbpedia.org/apply)
-
-
-
-[https://www.wikidata.org/wiki/Wikidata:Main_Page](https://www.wikidata.org/wiki/Wikidata:Main_Page)
