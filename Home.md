@@ -34,3 +34,7 @@ OpenKG.CN
 
 http://wiki.dbpedia.org/apply
 [http://wiki.dbpedia.org/apply](http://wiki.dbpedia.org/apply)
+
+
+
+[https://www.wikidata.org/wiki/Wikidata:Main_Page](https://www.wikidata.org/wiki/Wikidata:Main_Page)
