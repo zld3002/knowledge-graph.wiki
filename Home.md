@@ -30,3 +30,7 @@ OpenKG.CN
 
 中文通用百科知识图谱（CN-DBpedia）
 [中文通用百科知识图谱（CN-DBpedia）](http://openkg.cn/dataset/cndbpedia)
+
+
+http://wiki.dbpedia.org/apply
+[http://wiki.dbpedia.org/apply](http://wiki.dbpedia.org/apply)
