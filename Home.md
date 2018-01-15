@@ -13,6 +13,8 @@ DBpedia http://wiki.dbpedia.org/apply
 [http://wiki.dbpedia.org/apply](http://wiki.dbpedia.org/apply)
 
 
+大词林（http://www.bigcilin.com/
+[大词林](http://www.bigcilin.com/)
 
 [https://www.wikidata.org/wiki/Wikidata:Main_Page](https://www.wikidata.org/wiki/Wikidata:Main_Page)
 # 科普 | 知识图谱相关的名词解释
