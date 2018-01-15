@@ -1,7 +1,7 @@
 # 北大知识图谱
 [地址](https://github.com/thunlp)
 
-
+xlore
 [地址](http://xlore.org/mapping.html)
 
 中文通用百科知识图谱（CN-DBpedia）
