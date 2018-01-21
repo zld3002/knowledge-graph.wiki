@@ -45,8 +45,9 @@ OpenKG.CN
 # 用到的工具集
 [d2rq](http://d2rq.org/)
 
-牛逼的有实操的系列教程
+# 牛逼的有实操的系列教程
 [知识图谱基础之RDF，RDFS与OWL](https://zhuanlan.zhihu.com/p/32122644)
+[RDF查询语言SPARQL](https://zhuanlan.zhihu.com/p/32703794)
 
 [实践1](https://zhuanlan.zhihu.com/p/32389370)
 
