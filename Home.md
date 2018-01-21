@@ -47,6 +47,11 @@ OpenKG.CN
 
 牛逼的有实操的系列教程
 [知识图谱基础之RDF，RDFS与OWL](https://zhuanlan.zhihu.com/p/32122644)
+
 [实践1](https://zhuanlan.zhihu.com/p/32389370)
+
 [实践2](https://zhuanlan.zhihu.com/p/32552993)
+
 [实践3](https://zhuanlan.zhihu.com/p/32880610)
+
+
