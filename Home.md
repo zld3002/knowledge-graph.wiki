@@ -60,3 +60,6 @@ OpenKG.CN
 # SPARQL 
 SPARQL By Example[SPARQL By Example](https://www.w3.org/2009/Talks/0615-qbe/)
 
+# IBM知识图谱教程
+[教程](https://www.ibm.com/developerworks/cn/web/wa-data-integration-at-scale_sparql/index.html?ca=drs-)
+# [教程](http://www.cambridgesemantics.com/blog/semantic-university/learn-rdf/)某数据公司知识图谱教程
