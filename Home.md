@@ -64,6 +64,9 @@ SPARQL By Example[SPARQL By Example](https://www.w3.org/2009/Talks/0615-qbe/)
 [教程](https://www.ibm.com/developerworks/cn/web/wa-data-integration-at-scale_sparql/index.html?ca=drs-)
 IBM知识图谱教程  [Search RDF data with SPARQL](https://www.ibm.com/developerworks/xml/library/j-sparql/#artrelatedtopics)
 
+知识图谱 （Knowledge Graph） 专知 荟萃
+[知识图谱 （Knowledge Graph） 专知 荟萃](http://www.zhuanzhi.ai/topic/2001005380553956/awesome#Tutorial)
+
 # 某数据公司知识图谱教程
 [教程](http://www.cambridgesemantics.com/blog/semantic-university/learn-rdf/)
 
