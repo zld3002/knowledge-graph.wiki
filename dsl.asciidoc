@@ -1,3 +1,10 @@
 关于dsl的材料
 
 mps  https://confluence.jetbrains.com/display/MPSD20173/Fast+Track+to+MPS
+https://www.jetbrains.com/mps/documentation/
+微软技术：
+https://yq.aliyun.com/articles/300889?spm=a2c4e.11153959.blogcont176563.18.1bcff100E77Kzs
+
+https://code.msdn.microsoft.com/windowsdesktop/Visualization-and-Modeling-313535db
+书籍 领域特定语言
+https://yq.aliyun.com/articles/176563?spm=a2c4e.11153959.blogcont176562.11.7b47306bfQXKUy
