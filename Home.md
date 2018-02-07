@@ -59,7 +59,7 @@ https://github.com/RubenVerborgh/SPARQL.js
 [实践2](https://zhuanlan.zhihu.com/p/32552993)
 
 [实践3](https://zhuanlan.zhihu.com/p/32880610)
-
+demo https://github.com/Shuang0420/knowledge_graph_demo
 # SPARQL 
 SPARQL By Example[SPARQL By Example](https://www.w3.org/2009/Talks/0615-qbe/)
 
