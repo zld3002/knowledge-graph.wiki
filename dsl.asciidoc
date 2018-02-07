@@ -1,1 +1,2 @@
 关于dsl的材料
+https://confluence.jetbrains.com/display/MPSD20173/Fast+Track+to+MPS
