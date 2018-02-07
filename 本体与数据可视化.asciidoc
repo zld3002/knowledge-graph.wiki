@@ -1,0 +1,12 @@
+本体可视化
+ar.js
+http://geekplux.com/2018/01/18/augmented-reality-development-tech-in-web-frontend.html
+https://github.com/jeromeetienne/AR.js
+
+
+课程
+https://courses.cs.washington.edu/courses/cse512/16sp/
+北大
+http://vis.pku.edu.cn/
+
+http://vowl.visualdataweb.org/v2/
